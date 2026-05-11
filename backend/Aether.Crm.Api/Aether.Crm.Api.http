@@ -1,6 +1,0 @@
-@Aether.Crm.Api_HostAddress = http://localhost:5129
-
-GET {{Aether.Crm.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
