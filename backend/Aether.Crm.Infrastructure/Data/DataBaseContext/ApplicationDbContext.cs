@@ -1,3 +1,4 @@
+using System.Reflection;
 using Aether.Crm.Application.Data.DataBaseContext;
 using Aether.Crm.Domain.Models;
 using Microsoft.EntityFrameworkCore;
@@ -22,5 +23,8 @@ public class ApplicationDbContext : DbContext, IApplicationDbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
+
+        modelBuilder.ApplyConfigurationsFromAssembly(
+            Assembly.GetExecutingAssembly());
     }
 }

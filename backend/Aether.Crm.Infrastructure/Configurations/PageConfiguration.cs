@@ -16,5 +16,16 @@ public class PageConfiguration
                 id => id.Value,
                 value => PageId.Of(value)
             );
+
+        builder.Property(page => page.CrmProjectId)
+            .HasConversion(
+                id => id.Value,
+                value => CrmProjectId.Of(value)
+            );
+
+        builder
+            .HasMany(p => p.Components)
+            .WithOne(p => p.Page)
+            .HasForeignKey(s => s.PageId);
     }
 }

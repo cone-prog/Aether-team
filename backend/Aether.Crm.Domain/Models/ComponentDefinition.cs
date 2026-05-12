@@ -17,5 +17,5 @@ public class ComponentDefinition : Entity<ComponentDefinitionId>
 
     public bool IsDeleted { get; set; }
 
-    public List<Page> Pages { get; set; } = [];
+    public List<PageComponent> PageComponents { get; set; } = [];
 }

@@ -10,10 +10,15 @@ public class CrmProjectConfiguration
 {
     public void Configure(EntityTypeBuilder<CrmProject> builder)
     {
-        builder.Property(crmProgect => crmProgect.Id)
+        builder.Property(crmProject => crmProject.Id)
             .HasConversion(
                 id => id.Value,
                 value => CrmProjectId.Of(value)
             );
+
+        builder
+            .HasMany(p => p.Pages)
+            .WithOne(p => p.CrmProject)
+            .HasForeignKey(s => s.CrmProjectId);
     }
 }

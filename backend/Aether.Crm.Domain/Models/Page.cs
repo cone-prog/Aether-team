@@ -5,9 +5,9 @@ namespace Aether.Crm.Domain.Models;
 
 public class Page : Entity<PageId>
 {
-    public CrmProjectId ProjectId { get; set; } = null!;
+    public CrmProjectId CrmProjectId { get; set; } = null!;
 
-    public CrmProject Project { get; set; } = null!;
+    public CrmProject CrmProject { get; set; } = null!;
 
     public string Name { get; set; } = null!;
 
