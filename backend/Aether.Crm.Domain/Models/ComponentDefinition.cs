@@ -5,17 +5,21 @@ namespace Aether.Crm.Domain.Models;
 
 public class ComponentDefinition : Entity<ComponentDefinitionId>
 {
-    public string OwnerId { get; set; } = null!;
-
     public string Name { get; set; } = null!;
 
-    public string? Description { get; set; }
+    public string Type { get; set; } = null!;
 
-    public DateTime CreatedAt { get; set; }
+    public string Category { get; set; } = null!;
 
-    public DateTime UpdatedAt { get; set; }
+    public bool IsActive { get; set; } = true;
 
-    public bool IsDeleted { get; set; }
+    public string DefaultLayoutJson { get; set; } = "{}";
+
+    public string DefaultConfigJson { get; set; } = "{}";
+
+    public string DefaultStylesJson { get; set; } = "{}";
+
+    public string DefaultDataSourceJson { get; set; } = "[]";
 
     public List<PageComponent> PageComponents { get; set; } = [];
 }
