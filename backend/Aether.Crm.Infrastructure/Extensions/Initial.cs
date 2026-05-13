@@ -9,7 +9,7 @@ public static class Initial
         {
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("11111111-1111-1111-1111-111111111111")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Таблица",
                 Type = "antd.table",
                 Category = "Данные",
@@ -35,7 +35,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("22222222-2222-2222-2222-222222222222")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "KPI карточка",
                 Type = "antd.statistic",
                 Category = "Данные",
@@ -54,7 +54,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("33333333-3333-3333-3333-333333333333")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Гистограмма",
                 Type = "chart.bar",
                 Category = "Графики",
@@ -80,7 +80,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("44444444-4444-4444-4444-444444444444")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Круговая диаграмма",
                 Type = "chart.pie",
                 Category = "Графики",
@@ -106,7 +106,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("55555555-5555-5555-5555-555555555555")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Линейный график",
                 Type = "chart.line",
                 Category = "Графики",
@@ -132,7 +132,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("66666666-6666-6666-6666-666666666666")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Форма",
                 Type = "antd.form",
                 Category = "Формы",
@@ -153,7 +153,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("77777777-7777-7777-7777-777777777777")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Кнопка",
                 Type = "antd.button",
                 Category = "UI",
@@ -172,7 +172,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("88888888-8888-8888-8888-888888888888")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Заголовок",
                 Type = "antd.typography.title",
                 Category = "UI",
@@ -191,7 +191,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("99999999-9999-9999-9999-999999999999")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Текстовый блок",
                 Type = "antd.typography.paragraph",
                 Category = "UI",
@@ -208,7 +208,7 @@ public static class Initial
 
             new ComponentDefinition
             {
-                Id = ComponentDefinitionId.Of(Guid.Parse("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa")),
+                Id = ComponentDefinitionId.Of(Guid.NewGuid()),
                 Name = "Канбан доска",
                 Type = "custom.kanban",
                 Category = "Задачи",
